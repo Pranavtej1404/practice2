@@ -1,0 +1,44 @@
+# Combined Git Ignore for DevResourceHub (Backend & Frontend)
+
+# --- Backend (Spring Boot / Maven) ---
+devresourcehub/target/
+devresourcehub/bin/
+devresourcehub/*.class
+devresourcehub/*.jar
+devresourcehub/*.war
+devresourcehub/*.ear
+devresourcehub/*.log
+devresourcehub/.factorypath
+devresourcehub/.project
+devresourcehub/.settings/
+devresourcehub/.classpath
+devresourcehub/nb-configuration.xml
+
+# --- Frontend (React) ---
+devresourcehub/frontend/node_modules/
+devresourcehub/frontend/build/
+devresourcehub/frontend/.DS_Store
+devresourcehub/frontend/npm-debug.log*
+devresourcehub/frontend/yarn-debug.log*
+devresourcehub/frontend/yarn-error.log*
+devresourcehub/frontend/.env.local
+devresourcehub/frontend/.env.development.local
+devresourcehub/frontend/.env.test.local
+devresourcehub/frontend/.env.production.local
+
+# --- IDEs & System ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+HELP.md
+Thumbs.db
+desktop.ini
